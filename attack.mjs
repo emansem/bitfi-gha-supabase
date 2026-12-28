@@ -39,7 +39,7 @@ function inc(map, key) { map[key] = (map[key] || 0) + 1; }
 
 async function hit(ep, idx) {
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 12000);
+  const timer = setTimeout(() => ctrl.abort(), 5000);
   const t0 = Date.now();
   try {
     const res = await fetch(HOST + ep.path, { method: ep.method, headers: ep.headers, body: ep.body, signal: ctrl.signal });

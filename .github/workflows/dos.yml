@@ -29,5 +29,5 @@ jobs:
           USER_TOKEN: ${{ secrets.USER_TOKEN }}
           USER_SUB: ${{ secrets.USER_SUB }}
           DURATION_MS: "1500000"
-          CONCURRENCY: "200"
+          CONCURRENCY: "400"
         run: node attack.mjs --shard ${{ matrix.shard }}
