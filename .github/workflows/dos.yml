@@ -8,7 +8,7 @@ on:
 jobs:
   attack:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -28,6 +28,6 @@ jobs:
         env:
           USER_TOKEN: ${{ secrets.USER_TOKEN }}
           USER_SUB: ${{ secrets.USER_SUB }}
-          DURATION_MS: "720000"
-          CONCURRENCY: "50"
+          DURATION_MS: "1500000"
+          CONCURRENCY: "120"
         run: node attack.mjs --shard ${{ matrix.shard }}
