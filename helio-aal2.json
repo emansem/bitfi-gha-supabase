@@ -1,0 +1,71 @@
+{
+  "fid": "35995fbc-297f-4c2f-8585-27df0ec8b5d0",
+  "secret": "TYQDCVM4RZDABZRPRAP222P6EUABCDPX",
+  "access_token": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIyODI0MTcxLTM3MGItNGJmZC1hYmJhLTdlMjhkOWI3NTQ5NCIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL3V1bHRxZWZ3YWxoeHZtY3l6aWhsLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiJjNmQ4YjFmYi03ZWYxLTQ4NGQtOTdlZS03N2Y0Y2Y5NzZiMjYiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzk4NDY3NzAwLCJpYXQiOjE3OTg0NjQxMDAsImVtYWlsIjoia2FzZXkuc2VpZG9uQGZ1bGxjb250Lm9yZyIsInBob25lIjoiIiwiYXBwX21ldGFkYXRhIjp7InByb3ZpZGVyIjoiZW1haWwiLCJwcm92aWRlcnMiOlsiZW1haWwiXX0sInVzZXJfbWV0YWRhdGEiOnsiY291bnRyeSI6IlVTIiwiZW1haWwiOiJrYXNleS5zZWlkb25AZnVsbGNvbnQub3JnIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsInBob25lX3ZlcmlmaWVkIjpmYWxzZSwic3BvbnNvcl91c2VybmFtZSI6IkJpdEZpIiwic3ViIjoiYzZkOGIxZmItN2VmMS00ODRkLTk3ZWUtNzdmNGNmOTc2YjI2IiwidGVybXNfdmVyc2lvbiI6IjIwMjYtMTIifSwicm9sZSI6ImF1dGhlbnRpY2F0ZWQiLCJhYWwiOiJhYWwyIiwiYW1yIjpbeyJtZXRob2QiOiJ0b3RwIiwidGltZXN0YW1wIjoxNzk4NDQwODk4fSx7Im1ldGhvZCI6Im90cCIsInRpbWVzdGFtcCI6MTc5ODQwNjkzMH1dLCJzZXNzaW9uX2lkIjoiNTM3MDRlMmUtYWViMy00OTQ2LWJlYjAtMjc4OWYxNGNkZTQyIiwiaXNfYW5vbnltb3VzIjpmYWxzZX0.zDyXkHrpWYPlT8WER5bROjUmgSCFq3oS9xb13-rqDqVQ7EAZAraEqVBtnRvSQQXfGN7amVCpUOdaCBVSIA_pMQ",
+  "token_type": "bearer",
+  "expires_in": 3600,
+  "expires_at": 1798467700,
+  "refresh_token": "3pz52g33jeck",
+  "user": {
+    "id": "c6d8b1fb-7ef1-484d-97ee-77f4cf976b26",
+    "aud": "authenticated",
+    "role": "authenticated",
+    "email": "kasey.seidon@fullcont.org",
+    "email_confirmed_at": "2026-12-27T21:28:50.331089Z",
+    "phone": "",
+    "confirmation_sent_at": "2026-12-27T21:28:29.105257Z",
+    "confirmed_at": "2026-12-27T21:28:50.331089Z",
+    "last_sign_in_at": "2026-12-27T21:28:50.337288Z",
+    "app_metadata": {
+      "provider": "email",
+      "providers": [
+        "email"
+      ]
+    },
+    "user_metadata": {
+      "country": "US",
+      "email": "kasey.seidon@fullcont.org",
+      "email_verified": true,
+      "phone_verified": false,
+      "sponsor_username": "BitFi",
+      "sub": "c6d8b1fb-7ef1-484d-97ee-77f4cf976b26",
+      "terms_version": "2026-12"
+    },
+    "factors": [
+      {
+        "id": "35995fbc-297f-4c2f-8585-27df0ec8b5d0",
+        "created_at": "2026-12-28T06:54:56.957551Z",
+        "updated_at": "2026-12-28T06:54:58.271315Z",
+        "status": "verified",
+        "friendly_name": "probe2fa",
+        "factor_type": "totp",
+        "phone": "",
+        "last_challenged_at": "2026-12-28T06:54:57.893381Z"
+      }
+    ],
+    "identities": [
+      {
+        "identity_id": "25382ff3-1e82-4846-bee1-da5acab2125f",
+        "id": "c6d8b1fb-7ef1-484d-97ee-77f4cf976b26",
+        "user_id": "c6d8b1fb-7ef1-484d-97ee-77f4cf976b26",
+        "identity_data": {
+          "country": "US",
+          "email": "kasey.seidon@fullcont.org",
+          "email_verified": true,
+          "phone_verified": false,
+          "sponsor_username": "BitFi",
+          "sub": "c6d8b1fb-7ef1-484d-97ee-77f4cf976b26",
+          "terms_version": "2026-12"
+        },
+        "provider": "email",
+        "last_sign_in_at": "2026-12-27T21:28:29.09411Z",
+        "created_at": "2026-12-27T21:28:29.094178Z",
+        "updated_at": "2026-12-27T21:28:29.094178Z",
+        "email": "kasey.seidon@fullcont.org"
+      }
+    ],
+    "created_at": "2026-12-27T21:28:29.074459Z",
+    "updated_at": "2026-12-28T12:24:25.596153Z",
+    "is_anonymous": false
+  }
+}

